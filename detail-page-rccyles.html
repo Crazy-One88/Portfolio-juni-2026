@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RC Cycles — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/detailpage-styles.css" />
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // RC Cycles</a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="/imgs/Portfolio-banner-1.png" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">🚗</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">RC CYCLES</h1>
+            <p class="wb-subtitle">Configurator voor duurzame RC-auto's — maak je eigen groene auto.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">UI/UX Design</span>
+                <span class="wb-tag">Prototype</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">RC Cycles</h2>
+                        <p class="info-desc">Het concept is een online platform waar gebruikers hun eigen radiografisch bestuurbare auto kunnen samenstellen, met één groot verschil: alle onderdelen zijn gemaakt van gerecycled plastic. De uitdaging was om een digitale ervaring te creëren die niet alleen de functionaliteit van een configurator benadrukt, maar ook het duurzame en natuurvriendelijke karakter van het product uitstraalt.</p>
+                    </div>
+                    <!-- Nieuwe stats – label links, waarde rechts -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-label">Client</span>
+                            <span class="stat-value">Personal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Jaar</span>
+                            <span class="stat-value">2026</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Duur</span>
+                            <span class="stat-value">2 weken</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Figma</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- ====== HOOFDSTUK 1: Onderzoek ====== -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Onderzoek</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 1.png" alt="Onderzoek" /></div>
+                                        <p class="block-text">Ik startte met onderzoek naar de hedendaagse UI/UX van configurators in verschillende branches (auto's, sneakers, meubels) om patronen te herkennen in navigatie en gebruikersflow. Uit het onderzoek bleek dat gebruikers bij het samenstellen van een product behoefte hebben aan:<br><br>
+                                        <strong>Een duidelijke, lineaire stap-voor-stap flow (wizard).</strong><br>
+                                        <strong>Directe visuele feedback</strong> (het product verandert met elke keuze).<br>
+                                        <strong>Transparantie over duurzaamheid</strong> (welk plastic, waar komt het vandaan?).<br><br>
+                                        Deze inzichten vormden de basis voor het ontwerp van de configurator.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 2: Design & Interactie ====== -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Design &amp; Interactie</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">Ik werkte van schetsen naar mid-fi wireframes en uiteindelijk een hi-fi ontwerp in Figma. De configurator is opgebouwd uit duidelijke stappen (Stap 1: Kies je Chassis, Stap 2: Banden, etc.). De interactie staat centraal: bij elke selectie verandert de 3D-weergave van de auto in real-time (gesimuleerd in het prototype).<br><br>
+                                        De gridstructuur is strak en functioneel, maar laat ruimte voor sfeerbeelden en duidelijke knoppen. De hiërarchie zorgt ervoor dat de gebruiker altijd weet waar hij is in het proces.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 2.png" alt="Design & Interactie" /></div>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 3.png" alt="Wireframe 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 4.png" alt="Wireframe 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 3: Wireframing & Testing ====== -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Wireframing &amp; Testing</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 5.png" alt="Wireframing" /></div>
+                                        <p class="block-text">Na het ontwerpen van de mid-fi wireframes en het testen van de interactieflows, ging ik over tot de finalisering van het ontwerp. In deze fase werden alle losse schermen en componenten samengevoegd tot één samenhangend, klikbaar prototype. Ik heb de feedback uit eerdere iteraties verwerkt door de stap-indicator te versimpelen en de navigatie intuïtiever te maken.<br><br>
+                                        De tests met gebruikers toonden aan dat de flow duidelijk was en dat de visuele feedback (de veranderende auto) als prettig werd ervaren. Kleine aanpassingen in de laadtijd en de grootte van de knoppen zorgden voor een soepelere ervaring.</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 6.png" alt="Mockup 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 7.png" alt="Mockup 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 4: Finalizing & Style Guide ====== -->
+                            <div class="chapter-panel" data-index="3">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">04 — Finalizing &amp; Style Guide</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 12.png" alt="Style Guide Preview" /></div>
+                                        <p class="block-text">Om de consistentie te waarborgen ontwikkelde ik een uitgebreide Styleguide. Deze bevat het kleurenpalet (gebaseerd op natuur en recycling), de typografie (clean en goed leesbaar), de gridstructuur en de herbruikbare componenten zoals knoppen, sliders en keuzerondjes. De stijl is modern en minimalistisch.<br><br>
+                                        Het eindresultaat is een klikbaar Figma-prototype dat de configurator-ervaring volledig simuleert, met een sterke visuele identiteit die duurzaamheid uitstraalt.</p>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 15.png" alt="Volledige Style Guide" />
+                                        <div class="b-showcase-caption">Volledige Style Guide — kleuren, typografie, componenten</div>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 13.png" alt="Style Guide 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 14.png" alt="Style Guide 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 10.png" alt="Resultaat 1" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 2.png" alt="Resultaat 2" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 12.png" alt="Resultaat 3" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CLOSING (met verbeterde stats) ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="/imgs/Detail-pages/rccycles/Portfolio-rccycles-afb - 10.png" alt="Eindresultaat RC Cycles" />
+                    <div class="closing-showcase-text">De RC Cycles-configurator — duurzaam, interactief en overzichtelijk</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Het resultaat is een klikbaar Figma-prototype van de RC Cycles-configurator. De flow is naadloos en de visuele identiteit versterkt het duurzame karakter van het merk. Ik ben het meest trots op de balans tussen functionaliteit en merkbeleving; de gebruiker voelt zich niet overweldigd door technische keuzes, maar wordt juist uitgedaagd om zijn eigen unieke, groene auto te creëren.<br><br>
+                        Reflectie: Als volgende stap zou ik de 3D-visualisatie verder willen uitwerken om nog meer interactie te simuleren. Ook zou ik een "design history" willen toevoegen, zodat gebruikers hun gemaakte keuzes makkelijk kunnen terugzien en aanpassen. De uitdaging lag in het visueel maken van "duurzaamheid" zonder dat het saai of belerend overkomt. Ik denk dat het speelse karakter van de RC-auto en de frisse kleuren hier perfect in zijn geslaagd.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Bekijk het prototype →</a>
+                    </div>
+                    <!-- Verbeterde closing stats -->
+                    <div class="closing-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Prototype</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Weken</span>
+                            <span class="stat-value">2</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; UX — Quincy Sung</span>
+                    <span>Client — Personal Project</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <!-- Wordt dynamisch gevuld via JS (zelfde als andere detailpagina) -->
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/detailpage.js"></script>
+</body>
+</html>

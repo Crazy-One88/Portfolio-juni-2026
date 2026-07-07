@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GT86 Animation — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+        <link rel="stylesheet" href="/css/detailpage-styles.css" />
+
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // GT86 Animation </a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="https://picsum.photos/seed/gt86-hero/1800/1200" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">車</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">GT86 Animation</h1>
+            <p class="wb-subtitle">Een realistische 3D-animatie van de Toyota GT86 — van clay render tot finale showreel.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">3D Animation</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">GT86 Animation</h2>
+                        <p class="info-desc">Voor Toyota Motorsport bouwden we een volledig 3D-model van de GT86, inclusief interieur, lakmaterialen en een studio-omgeving. Het resultaat is een reeks cinematic shots die de lijnen en het karakter van de auto benadrukken — gebruikt voor social content en de dealer-showreel.</p>
+                    </div>
+                    <div class="stats-row">
+                        <div>
+                            <div class="stat-value">Toyota</div>
+                            <div class="stat-label">Client</div>
+                        </div>
+                        <div>
+                            <div class="stat-value">2026</div>
+                            <div class="stat-label">Jaar</div>
+                        </div>
+                        <div>
+                            <div class="stat-value">3 mnd</div>
+                            <div class="stat-label">Duur</div>
+                        </div>
+                        <div>
+                            <div class="stat-value">1</div>
+                            <div class="stat-label">Designer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Blender</span>
+                    <span class="tool-chip">After Effects</span>
+                    <span class="tool-chip">Photoshop</span>
+                    <span class="tool-chip">Premiere Pro</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- ====== HOOFDSTUK 1 ====== -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Research</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-r1/900/700" alt="Research" /></div>
+                                        <p class="block-text">We begonnen met een uitgebreide referentie-studie: honderden foto's van de originele GT86, lichtcondities in de studio, en concurrerende automotive-renders. <strong>Precisie in de lijnen</strong> was vanaf dag één het uitgangspunt.</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-r2/500/500" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-r3/500/500" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-r4/500/500" alt="" /></div>
+                                    </div>
+                                    <blockquote class="b-quote">"Een auto is pas geloofwaardig in 3D als je de lak zou willen aanraken."<span class="q-author">— Creative Director</span></blockquote>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 2 ====== -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Concept</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">In deze fase kozen we de camera-taal: lage hoeken, langzame dolly's en een studio-setting met een enkele hard-light bron om de vormen van de carrosserie te benadrukken.</p>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-c1/900/700" alt="Concept" /></div>
+                                    </div>
+                                    <div class="b-two-one">
+                                        <div class="stack">
+                                            <div class="block-img"><img src="https://picsum.photos/seed/gt86-c2/700/440" alt="" /></div>
+                                            <div class="block-img"><img src="https://picsum.photos/seed/gt86-c3/700/440" alt="" /></div>
+                                        </div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-c4/700/900" alt="" /></div>
+                                    </div>
+                                    <div class="b-badges">
+                                        <span class="tool-chip">Storyboard</span>
+                                        <span class="tool-chip">Moodboard</span>
+                                        <span class="tool-chip">Lighting tests</span>
+                                        <span class="tool-chip">Camera blocking</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 3 ====== -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Process</h3>
+                                    <div class="b-carousel">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-p1/500/380" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-p2/500/380" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-p3/500/380" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-p4/500/380" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-p5/500/380" alt="" /></div>
+                                    </div>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-p6/900/700" alt="" /></div>
+                                        <p class="block-text">Het chassis en het interieur zijn los gemodelleerd zodat we shots konden opbouwen zonder de renderload van de volledige scene. Elke onderdeel kreeg zijn eigen materiaal-iteratie.</p>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="https://picsum.photos/seed/gt86-p7/1400/600" alt="" />
+                                        <div class="b-showcase-caption">Vroege clay-render zonder materialen</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 4 ====== -->
+                            <div class="chapter-panel" data-index="3">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">04 — Design</h3>
+                                    <div class="b-one-two">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-d1/700/900" alt="" /></div>
+                                        <div class="stack">
+                                            <div class="block-img"><img src="https://picsum.photos/seed/gt86-d2/700/440" alt="" /></div>
+                                            <div class="block-img"><img src="https://picsum.photos/seed/gt86-d3/700/440" alt="" /></div>
+                                        </div>
+                                    </div>
+                                    <blockquote class="b-quote">"De lak moest ademen — niet perfect glad, maar levend onder licht."<span class="q-author">— Lookdev Artist</span></blockquote>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-d4/500/500" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-d5/500/500" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-d6/500/500" alt="" /></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 5 ====== -->
+                            <div class="chapter-panel" data-index="4">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">05 — Prototype</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">De eerste volledige render-pass draaide in een dag — genoeg om de timing van de camerabeweging en de belichting te toetsen voordat we naar finale kwaliteit gingen.</p>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-pr1/900/700" alt="" /></div>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="https://picsum.photos/seed/gt86-pr2/1400/600" alt="" />
+                                        <div class="b-showcase-caption">Preview-render, 480p, ongepolijst</div>
+                                    </div>
+                                    <div class="b-badges">
+                                        <span class="tool-chip">Preview render</span>
+                                        <span class="tool-chip">Motion test</span>
+                                        <span class="tool-chip">Client review</span>
+                                        <span class="tool-chip">Kleurcorrectie</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 6 ====== -->
+                            <div class="chapter-panel" data-index="5">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">06 — Final</h3>
+                                    <div class="b-showcase">
+                                        <img src="https://picsum.photos/seed/gt86-f1/1400/700" alt="" />
+                                        <div class="b-showcase-caption">Finale render, 4K, volledige lookdev</div>
+                                    </div>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-f2/900/700" alt="" /></div>
+                                        <p class="block-text">Het eindresultaat combineert alle voorgaande fases: geometrie, materialen, belichting en camera-werk in één 90 seconden durende showreel, geleverd in 4K.</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-f3/500/500" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-f4/500/500" alt="" /></div>
+                                        <div class="block-img"><img src="https://picsum.photos/seed/gt86-f5/500/500" alt="" /></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="https://picsum.photos/seed/showcase1/1600/900" alt="Showcase 1" /></div>
+                        <div class="showcase-slide"><img src="https://picsum.photos/seed/showcase2/1600/900" alt="Showcase 2" /></div>
+                        <div class="showcase-slide"><img src="https://picsum.photos/seed/showcase3/1600/900" alt="Showcase 3" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ===== CLOSING ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="https://picsum.photos/seed/gt86-final/1800/700" alt="Eindresultaat GT86 animatie" />
+                    <div class="closing-showcase-text">Het eindresultaat: 90 seconden cinematic showreel</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Dit project was een reis van concept tot eindproduct. Van de eerste clay-renders tot de finale kleur-grade — elke stap bracht de GT86 dichter bij het gevoel dat Toyota wilde overbrengen: precisie met karakter. Het is inmiddels gebruikt in drie dealer-campagnes.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Bekijk live project →</a>
+                    </div>
+                    <div class="closing-stats">
+                        <div>
+                            <div class="stat-value">120+</div>
+                            <div class="stat-label">Render-uren</div>
+                        </div>
+                        <div>
+                            <div class="stat-value">8</div>
+                            <div class="stat-label">Versies</div>
+                        </div>
+                        <div>
+                            <div class="stat-value">3</div>
+                            <div class="stat-label">Campagnes</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; 3D — Studio Naam</span>
+                    <span>Client — Toyota Motorsport</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <div class="rec-card">
+                        <img src="https://picsum.photos/seed/proj-911/700/540" alt="911 Restomod" />
+                        <div class="rec-tag">3D Animation</div>
+                        <h4>911 Restomod Film <span class="rec-year">2025</span></h4>
+                    </div>
+                    <div class="rec-card">
+                        <img src="https://picsum.photos/seed/proj-rs/700/540" alt="RS Concept" />
+                        <div class="rec-tag">CGI Film</div>
+                        <h4>RS Concept Reveal <span class="rec-year">2026</span></h4>
+                    </div>
+                    <div class="rec-card">
+                        <img src="https://picsum.photos/seed/proj-m4/700/540" alt="M4 Livery" />
+                        <div class="rec-tag">Visual Design</div>
+                        <h4>M4 Livery Design <span class="rec-year">2025</span></h4>
+                    </div>
+                    <div class="rec-card">
+                        <img src="https://picsum.photos/seed/proj-moto/700/540" alt="Moto Render" />
+                        <div class="rec-tag">Product Render</div>
+                        <h4>Moto Product Render <span class="rec-year">2024</span></h4>
+                    </div>
+                    <div class="rec-card">
+                        <img src="https://picsum.photos/seed/proj-ev/700/540" alt="EV Concept" />
+                        <div class="rec-tag">3D Animation</div>
+                        <h4>EV Concept Teaser <span class="rec-year">2026</span></h4>
+                    </div>
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+ 
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+    <script src="/js/script.js"></script>
+        <script src="/js/detailpage.js"></script>
+</body>
+
+
+</html>

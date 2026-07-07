@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plastic Soup — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/detailpage-styles.css" />
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // Plastic Soup</a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="/imgs/Portfolio-banner-3.png" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">🌊</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">PLASTIC SOUP</h1>
+            <p class="wb-subtitle">Een poster over context en perceptie — hoe beeld ons bewustzijn kan veranderen.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">UI/UX Design</span>
+                <span class="wb-tag">Poster</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">Plastic Soup</h2>
+                        <p class="info-desc">Voor dit project onderzocht ik hoe de context van een object de perceptie van de kijker volledig kan veranderen. Een hamer op een bouwplaats geeft een heel ander beeld dan een hamer op een plaats delict — het object blijft hetzelfde, maar de betekenis verschuift radicaal. Dit principe paste ik toe op een maatschappelijk urgent thema: de Plastic Soup. Met behulp van AI creëerde ik een poster die de relatie tussen mens en natuur op een confronterende manier visualiseert. Het doel was om een krachtige, beeldende "wake-up call" te ontwerpen die de kijker aanzet tot reflectie over plasticvervuiling.</p>
+                    </div>
+                    <!-- Nieuwe stats – label links, waarde rechts -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-label">Client</span>
+                            <span class="stat-value">Personal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Jaar</span>
+                            <span class="stat-value">2026</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Duur</span>
+                            <span class="stat-value">2 weken</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Figma</span>
+                    <span class="tool-chip">AI</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- ====== HOOFDSTUK 1: Onderzoek ====== -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Onderzoek</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 1.png" alt="Onderzoek" /></div>
+                                        <p class="block-text">Ik startte met een onderzoek naar het fenomeen beeldvorming: hoe betekenis ontstaat door de context waarin een object of situatie wordt geplaatst. Een bekend voorbeeld is de hamer:<br><br>
+                                        <strong>Scene 1 — Context A (Bouwplaats):</strong> De hamer is een symbool van productie, kracht en ambacht. Het roept associaties op met werken, bouwen en vooruitgang.<br><br>
+                                        <strong>Scene 2 — Context B (Plaats delict):</strong> Dezelfde hamer wordt een symbool van geweld, angst en tragedie. De betekenis verschuift volledig door de omgeving.<br><br>
+                                        Dit principe is cruciaal in de beeldende kunst en reclame: door een object in een onverwachte context te plaatsen, kun je een compleet nieuwe boodschap overbrengen. Ik vroeg me af: wat gebeurt er als we alledaags plastic niet in een supermarkt of vuilnisbak plaatsen, maar in een soepkom, als een consumptieproduct?</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 2.png" alt="Scene 1 - Bouwplaats" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 3.png" alt="Scene 2 - Plaats delict" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 2: Design & Concept ====== -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Design &amp; Concept</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">Vervolgens verdiepte ik me in de Plastic Soup: de enorme ophoping van plastic afval in de oceanen. Jaarlijks belandt miljoenen tonnen plastic in zee, met desastreuze gevolgen voor het zeeleven en uiteindelijk ook voor de mens via de voedselketen. Microplastics worden aangetroffen in vis, zout en zelfs drinkwater. Het probleem is grootschalig, maar tegelijkertijd vaak onzichtbaar voor het grote publiek.<br><br>
+                                        Het centrale concept van mijn poster is een soepkom gevuld met plastic afval. Door plastic te presenteren als "voedsel" maak ik de vervuiling tastbaar en persoonlijk. De soep is een universeel symbool voor voeding, warmte en comfort — door dit te doorbreken met plastic, ontstaat er een ongemakkelijke, vervreemdende ervaring.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 4.png" alt="Design & Concept" /></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 3: Finalizing ====== -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Finalizing</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 5.png" alt="Finalizing" /></div>
+                                        <p class="block-text">In de finaliseringsfase heb ik de beste AI-generaties geselecteerd en bewerkt tot één krachtige poster. Ik heb geëxperimenteerd met:<br><br>
+                                        <strong>Compositie:</strong> De soepkom staat centraal, met op de achtergrond een vervuilde oceaan of industriële setting om de context te versterken.<br>
+                                        <strong>Kleurgebruik:</strong> Een contrast tussen warme, "eetbare" kleuren (bouillon, groenten) en koude, industriële kleuren (plastic, chemisch blauw) om de spanning te verhogen.<br>
+                                        <strong>Tekst &amp; Typografie:</strong> Een confronterende titel zoals "WAKE UP CALL" of "PLASTIC SOUP" in een krachtig, vet lettertype dat de urgentie van de boodschap versterkt.<br><br>
+                                        Het eindresultaat is een poster die niet mooi is om naar te kijken, maar die juist door zijn lelijkheid en vervreemding de kijker aan het denken zet.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 4.png" alt="Concept" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 5.png" alt="Finalizing" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 6.png" alt="Resultaat" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CLOSING (met verbeterde stats) ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="/imgs/Detail-pages/plasticsoup/Portfolio-plastic-soup-afb - 6.png" alt="Eindresultaat Plastic Soup" />
+                    <div class="closing-showcase-text">De confronterende poster: Plastic Soup als wake-up call</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Het resultaat is een confronterende poster die de kijker direct raakt. De Plastic Soup is niet langer een abstract begrip, maar een tastbaar, vies en onsmakelijk beeld dat blijft hangen. De poster illustreert op een krachtige manier hoe de mens met de natuur omgaat: als een consumptieproduct dat we gedachteloos vervuilen en weggooien.<br><br>
+                        Reflectie: Ik vond het fascinerend hoe krachtig beeldvorming kan zijn. Een simpele contextwissel — van hamer op bouwplaats naar hamer op plaats delict — verandert alles. Hetzelfde geldt voor plastic: door het te presenteren als "soep" maak ik het probleem persoonlijk en herkenbaar. De samenwerking met AI voelde als een natuurlijke stap; het stelde me in staat om beelden te creëren die ik anders niet zou kunnen maken. Als volgende stap zou ik de poster willen testen in de openbare ruimte, bijvoorbeeld op een bushalte of in een winkelstraat, om te zien hoe voorbijgangers reageren en of de boodschap echt overkomt.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Bekijk de poster →</a>
+                    </div>
+                    <!-- Verbeterde closing stats -->
+                    <div class="closing-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Poster</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Weken</span>
+                            <span class="stat-value">2</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; Concept — Quincy Sung</span>
+                    <span>Client — Personal Project</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <!-- Wordt dynamisch gevuld via JS (zelfde als andere detailpagina) -->
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/detailpage.js"></script>
+</body>
+</html>

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quincy Sung // Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Noto+Sans+TC:wght@200;300;400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/home.css" />
+</head>
+<body>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <div class="logo">QS // SUNG</div>
+            <button class="hamburger" id="hamburger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <div class="page-wrapper">
+        <main>
+
+            <!-- ===== HERO BANNER (fixed) ===== -->
+            <section class="hero" id="heroBanner">
+                <div class="hero-bg" id="heroBg">
+                    <div class="hero-bg-layer active" id="heroBgCurrent"></div>
+                    <div class="hero-bg-layer" id="heroBgNext"></div>
+                </div>
+
+                <div class="cloud-container" id="cloudContainer"></div>
+
+                <div class="hero-content">
+                    <div class="hero-text">
+
+                        <p class="section-meta">01 // HERO</p>
+                        <span class="header-tag-cn" id="heroChineseTag">創意開發</span>
+                        <h1 class="hero-title">
+                            <span>Quincy Sung </span>
+                            <span class="gold-text" id="heroRole">All rounder_</span>
+                        </h1>
+                        <p id="heroDescription">Ik fuseer brute functionaliteit met compromisloze esthetiek tot gedenkwaardige digitale interacties.</p>
+                        <a href="#work" class="nova-btn">Bekijk werk</a>
+                    </div>
+                    <div class="hero-image">
+                        <img id="heroImage" src="/imgs/portfolio-header-img-1.png" alt="Quincy Sung" />
+                    </div>
+                </div>
+
+                <button class="scroll-down" id="heroScrollDown">↓</button>
+            </section>
+
+            <!-- ===== FILLER DIV (geeft ruimte) ===== -->
+            <div class="hero-filler"></div>
+
+            <!-- ===== MEDAL / EXPERTISE SECTION ===== -->
+            <section class="medal-section">
+                <div class="page-wrapper">
+                    <div class="medal-header">
+                        <p class="section-meta">07 // EXPERTISES</p>
+                        <span class="header-tag-cn">專長</span>
+                        <h2 class="section-title">Expertises<br />in beeld</h2>
+                    </div>
+
+                    <div class="medal-grid">
+                        <!-- Item 1 – Creatief -->
+                        <div class="medal-item" data-index="0">
+                            <img src="/imgs/Portfolio-icon-skills-1-outline.png"
+                                 data-outline="/imgs/Portfolio-icon-skills-1-outline.png"
+                                 data-gold="/imgs/Portfolio-icon-skills-1-gold.png"
+                                 alt="Creative" />
+                            <h3 class="medal-chinese">創意</h3>
+                            <h4 class="medal-name">Creative</h4>
+                            <p class="medal-desc">Ik bedenk frisse concepten en vertaal ideeën naar krachtige ontwerpen.</p>
+                        </div>
+                        <!-- Item 2 – Origineel -->
+                        <div class="medal-item" data-index="1">
+                            <img src="/imgs/Portfolio-icon-skills-2-outline.png"
+                                 data-outline="/imgs/Portfolio-icon-skills-2-outline.png"
+                                 data-gold="/imgs/Portfolio-icon-skills-2-gold.png"
+                                 alt="Original" />
+                            <h3 class="medal-chinese">原創</h3>
+                            <h4 class="medal-name">Original</h4>
+                            <p class="medal-desc">Ik zoek altijd naar nieuwe invalshoeken en durf buiten de gebaande paden te treden.</p>
+                        </div>
+                        <!-- Item 3 – Precisie -->
+                        <div class="medal-item" data-index="2">
+                            <img src="/imgs/Portfolio-icon-skills-3-outline.png"
+                                 data-outline="/imgs/Portfolio-icon-skills-3-outline.png"
+                                 data-gold="/imgs/Portfolio-icon-skills-3-gold.png"
+                                 alt="Precise" />
+                            <h3 class="medal-chinese">精準</h3>
+                            <h4 class="medal-name">Precise</h4>
+                            <p class="medal-desc">Elke pixel, elke lijn en elke animatie telt – ik streef naar perfectie.</p>
+                        </div>
+                        <!-- Item 4 – Technisch -->
+                        <div class="medal-item" data-index="3">
+                            <img src="/imgs/Portfolio-icon-skills-4-outline.png"
+                                 data-outline="/imgs/Portfolio-icon-skills-4-outline.png"
+                                 data-gold="/imgs/Portfolio-icon-skills-4-gold.png"
+                                 alt="Technical" />
+                            <h3 class="medal-chinese">技術</h3>
+                            <h4 class="medal-name">Technical</h4>
+                            <p class="medal-desc">Ik vertaal visie naar code en bouw interactieve ervaringen die werken.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== WERK SECTIE – 6 projecten ===== -->
+            <section id="work" class="section-spacer">
+                <div class="section-header">
+                    <div class="title-group">
+                        <p class="section-meta">02 // WORK</p>
+                        <span class="header-tag-cn">精選作品</span>
+                        <h2 class="section-title">Geselecteerd<br />Werk</h2>
+                    </div>
+                </div>
+
+                <div class="full-width-scroll">
+                    <div class="scroll-wrapper">
+                        <!-- 1. GT86 Animation -->
+                        <a href="detailpages/detail-page-car-model.html" class="project-card">
+                            <img src="/imgs/Portfolio-thumbnail - 6.png" class="project-thumbnail" alt="GT86 Animation" />
+                            <span class="year">'26</span>
+                            <div class="project-content">
+                                <p>3D Animation</p>
+                                <h3>GT86 Animation</h3>
+                            </div>
+                        </a>
+                        <!-- 2. Typography Identity -->
+                        <a href="detailpages/detail-page-typografie.html" class="project-card">
+                            <img src="/imgs/Portfolio-thumbnail - 12.png" class="project-thumbnail" alt="Typography Identity" />
+                            <span class="year">'26</span>
+                            <div class="project-content">
+                                <p>Designing</p>
+                                <h3>Typography Identity</h3>
+                            </div>
+                        </a>
+                        <!-- 3. Plastic Soup -->
+                        <a href="detailpages/detail-page-plastic-soup.html" class="project-card">
+                            <img src="/imgs/Portfolio-thumbnail - 9.png" class="project-thumbnail" alt="Plastic Soup" />
+                            <span class="year">'25</span>
+                            <div class="project-content">
+                                <p>AI Design</p>
+                                <h3>Plastic Soup</h3>
+                            </div>
+                        </a>
+                        <!-- 4. RCCYCLES -->
+                        <a href="detailpages/detail-page-rccyles.html" class="project-card">
+                            <img src="/imgs/Portfolio-thumbnail - 15.png" class="project-thumbnail" alt="RCCYCLES" />
+                            <span class="year">'25</span>
+                            <div class="project-content">
+                                <p>Web UI Design</p>
+                                <h3>RCCYCLES</h3>
+                            </div>
+                        </a>
+                        <!-- 5. PACKAGE ARRIVAL -->
+                        <a href="detailpages/detail-page-packages.html" class="project-card">
+                            <img src="/imgs/Portfolio-thumbnail - 13.png" class="project-thumbnail" alt="PACKAGE ARRIVAL" />
+                            <span class="year">'25</span>
+                            <div class="project-content">
+                                <p>UI/UX</p>
+                                <h3>PACKAGE ARRIVAL</h3>
+                            </div>
+                        </a>
+                        <!-- 6. SURVIVAL 101 GUIDE -->
+                        <a href="detailpages/detail-page-survival101.html" class="project-card">
+                            <img src="/imgs/Portfolio-thumbnail - 3.png" class="project-thumbnail" alt="SURVIVAL 101 GUIDE" />
+                            <span class="year">'24</span>
+                            <div class="project-content">
+                                <p>Visual</p>
+                                <h3>SURVIVAL 101 GUIDE</h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <a href="work.html" class="nova-btn">Bekijk Gallery →</a>
+            </section>
+
+            <!-- ===== TIMELINE ===== -->
+            <section class="section-spacer">
+                <div class="section-header">
+                    <div class="title-group">
+                        <p class="section-meta">03 // TIMELINE</p>
+                        <span class="header-tag-cn">歷程</span>
+                        <h2 class="section-title">Ervaring &<br />Tijdlijn</h2>
+                    </div>
+                </div>
+                <div class="timeline-layout">
+                    <div class="timeline-row">
+                        <span class="time-period">'25 — HEDEN</span>
+                        <span class="time-role">UI/UX Student</span>
+                        <span class="time-company">Hogeschool v Amsterdam</span>
+                    </div>
+                    <div class="timeline-row">
+                        <span class="time-period">'17 — '21</span>
+                        <span class="time-role">GAME ARTIST</span>
+                        <span class="time-company">MEDIA COLLEGE AMSTERDAM</span>
+                    </div>
+                    <div class="timeline-row">
+                        <span class="time-period">'13 — 17'</span>
+                        <span class="time-role">SKETCHBOOK WARRIOR</span>
+                        <span class="time-company">Fioretti High School</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== ABOUT ME ===== -->
+            <section id="about" class="section-spacer">
+                <div class="asian-character">設計師</div>
+                <div class="about-grid">
+                    <img src="/imgs/quincysungpicture.png" alt="Quincy Sung" class="about-avatar" />
+                    <div class="about-content">
+                        <div class="section-header">
+                            <div class="title-group">
+                                <p class="section-meta">06 // ABOUT ME</p>
+                                <span class="header-tag-cn">核心技能</span>
+                                <h2 class="section-title">Let me <br />introduce,</h2>
+                            </div>
+                        </div>
+                        <p style="margin-top: 2rem;">Als multidisciplinair designer en developer balanceer ik op het snijvlak van brute code crystalline en redactionele esthetiek. Geïnspireerd door Zwitserse typografie og urban subculturen.</p>
+                        <p style="margin-top: 1rem;">Ik bouw digitale ervaringen die niet alleen overtuigen, maar een onuitwisbare indruk achterlaten.</p>
+                        <a href="#more-about" class="nova-btn">Meer over mij →</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== SKILLS ===== -->
+            <section id="skills" class="section-spacer">
+                <div class="section-header">
+                    <div class="title-group">
+                        <p class="section-meta">05 // SKILLS</p>
+                        <span class="header-tag-cn">核心技能</span>
+                        <h2 class="section-title">Core Skills</h2>
+                    </div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-block graphic">
+                        <h3>Graphic Design</h3>
+                        <p class="skill-desc">Het conceptualiseren van krachtige, visuele systemen, Zwitserse typografie en redactionele merkidentiteiten.</p>
+                    </div>
+                    <div class="skill-block uiux">
+                        <h3>UI / UX</h3>
+                        <p class="skill-desc">Het ontwerpen van pixel-perfecte interfaces, geavanceerde user journeys en interactieve prototypes.</p>
+                    </div>
+                    <div class="skill-block threed">
+                        <h3>3D Design</h3>
+                        <p class="skill-desc">Creëren van abstracte 3D-assets, motion graphics en diepte-elementen voor immersive ervaringen.</p>
+                    </div>
+                    <div class="skill-block dev">
+                        <h3>Creative Development</h3>
+                        <p class="skill-desc">Het omzetten van complexe designs in schone code, soepele animaties en interactieve front-end systemen.</p>
+                    </div>
+                    <div class="skill-block motion">
+                        <h3>Motion Design</h3>
+                        <p class="skill-desc">Het creëren van dynamische visuele ervaringen, 2D/3D animatie en bewegende graphics voor storytelling.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PROCESS ===== -->
+            <section class="section-spacer">
+                <div class="section-header">
+                    <div class="title-group">
+                        <p class="section-meta">06 // PROCESS</p>
+                        <span class="header-tag-cn">階段</span>
+                        <h2 class="section-title">Mijn<br />Aanpak</h2>
+                    </div>
+                </div>
+                <div class="process-grid">
+                    <div class="process-step">
+                        <span class="step-num">01 //</span>
+                        <h3>Ontdekking</h3>
+                        <p>Diepduiken in de merkidentiteit, doelstellingen en de gewenste esthetiek.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-num">02 //</span>
+                        <h3>Design</h3>
+                        <p>Visuele systemen opzetten en interfaces ontwerpen zonder compromissen.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-num">03 //</span>
+                        <h3>Development</h3>
+                        <p>Schone code schrijven, animaties inbakken en performance optimaliseren.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-num">04 //</span>
+                        <h3>Lancering</h3>
+                        <p>De pixel-perfecte oplevering en livegang van een ijzersterk digitaal product.</p>
+                    </div>
+                </div>
+            </section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section-spacer" id="services">
+    <div class="page-wrapper">
+        <div class="section-header">
+            <div class="title-group">
+                <p class="section-meta">06 // SERVICES</p>
+                <span class="header-tag-cn">核能核心</span>
+                <h2 class="section-title">Waarmee kan ik<br />Helpen?</h2>
+            </div>
+            <p class="section-sub">Klik op een categorie – de afbeelding verandert en de subcategorieën worden zichtbaar.</p>
+        </div>
+
+        <div class="services-layout">
+            <ul class="services-menu" id="servicesMenu">
+                <!-- word dynamisch gevuld vanuit JS -->
+            </ul>
+            <div class="services-visual" id="servicesVisual">
+                <img id="serviceImage" src="" alt="service visual" />
+                <!-- Titel op de afbeelding (verborgen totdat er een categorie is geselecteerd) -->
+                <div class="service-image-title" id="serviceImageTitle">
+                    <span class="category">Branding</span>
+                    <span class="sub"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detail sectie (alleen thumbnails, rechts) -->
+        <div class="services-detail" id="servicesDetail">
+            <div class="services-thumbnails" id="servicesThumbnails"></div>
+        </div>
+
+        <div class="auto-indicator">
+            <span>⏵ auto‑scroll</span>
+            <span class="indicator-dots" id="indicatorDots"></span>
+        </div>
+    </div>
+</section>
+
+            <!-- ===== QUOTES CAROUSEL ===== -->
+            <section class="section-spacer">
+                <div class="quotes-container">
+                    <div class="quote-slide active">
+                        <p class="quote-text">"Quincy levert code die net zo oogverblindend is als haar ontwerpen."</p>
+                        <span class="quote-author">Tech Director // Nexus</span>
+                    </div>
+                    <div class="quote-slide">
+                        <p class="quote-text">"Een absolute zeldzaamheid in de industrie: oog voor detail én technisch superieur."</p>
+                        <span class="quote-author">Creative Director // Aether Labs</span>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="nav-arrow" id="prev-quote">←</button>
+                        <div class="dots" id="carousel-dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <button class="nav-arrow" id="next-quote">→</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CONTACT ===== -->
+            <section id="contact" class="section-spacer">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="title-group">
+                            <p class="section-meta">05 // CONTACT</p>
+                            <span class="header-tag-cn">聯絡</span>
+                            <h3 class="section-title">Let's build<br />something<br /><span class="gold-text">legendary.</span></h3>
+                        </div>
+                        <a href="mailto:hello@quincysung.com" class="nova-btn gold-fill">Stuur een e-mail</a>
+                    </div>
+
+                    <div class="phone-container">
+                        <div class="phone-sim">
+                            <div class="phone-screen" id="phone-screen">
+                                <div class="phone-top-bar">
+                                    <span>09:41</span>
+                                    <div class="phone-status-icons">📶 🪫</div>
+                                </div>
+                                <div class="phone-contact-profile">
+                                    <img src="/imgs/Portfolio-icon-about-phone.png" class="phone-avatar" alt="Avatar Mini" />
+                                    <span class="phone-contact-name">Quincy Sung</span>
+                                    <span class="phone-contact-status">Online</span>
+                                </div>
+                                <div class="phone-content">
+                                    <a href="#" class="phone-btn active-vibe">
+                                        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                        Plan een Call in
+                                    </a>
+                                    <a href="#" class="phone-btn" id="bright-trigger">
+                                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+                                        Licht Scherm Aan
+                                    </a>
+                                </div>
+                                <div class="phone-home-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== RESET ===== -->
+            <section class="reset-section">
+                <p class="reset-text">Terug naar de start</p>
+                <button class="reset-trigger" id="scroll-to-top">
+                    <span>↑</span>
+                    Top
+                </button>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ SCRIPTS ============ -->
+    <script src="/js/script.js"></script>
+    <script src="/js/main.js"></script>
+
+</body>
+</html>

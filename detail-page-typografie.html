@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typografie — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/detailpage-styles.css" />
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // Typografie</a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="/imgs/Portfolio-banner-2.png" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">🔤</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">TYPOGRAFIE</h1>
+            <p class="wb-subtitle">StyleTurn — Modern Blackletter voor Hiphop.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">Typografie</span>
+                <span class="wb-tag">Artwork</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">Typografie</h2>
+                        <p class="info-desc">Voor het vak Typografie ging ik op zoek naar het perfecte lettertype dat de essentie van hiphopcultuur, met een focus op dans en breakdance, weet te vangen. Het resultaat is StyleTurn, een modern blackletter-font dat de energie van de straat uitstraalt zonder te schreeuwen. In dit project onderzocht ik niet alleen de geschiedenis en kenmerken van het font, maar creëerde ik ook een bijpassend artwork waarin de typografie centraal staat. Het doel was om een tijdloos, veelzijdig lettertype te vinden dat geschikt is voor posters, kleding en logo's binnen de hiphopscene.</p>
+                    </div>
+                    <!-- Nieuwe stats – label links, waarde rechts -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-label">Client</span>
+                            <span class="stat-value">Personal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Jaar</span>
+                            <span class="stat-value">2026</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Duur</span>
+                            <span class="stat-value">3 weken</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Figma</span>
+                    <span class="tool-chip">Adobe</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- ====== HOOFDSTUK 1: Onderzoek ====== -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Onderzoek</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 1.png" alt="Onderzoek" /></div>
+                                        <p class="block-text">Ik startte met een uitgebreid onderzoek naar de relatie tussen typografie en hiphopcultuur. Uit literatuurstudie (o.a. Dyer, 2019; Smith, 2021) bleek dat hiphop-typografie vaak gekenmerkt wordt door krachtige, hoekige vormen die de energie van de straat weerspiegelen. Ik analyseerde bestaande lettertypes die veel gebruikt worden in urban contexten en keek naar de evolutie van graffiti naar digitale fonts.<br><br>
+                                        Tijdens mijn zoektocht stuitte ik op StyleTurn, ontworpen door ikiiko. Dit moderne blackletter-font sprak mij direct aan vanwege de unieke combinatie van traditionele, decoratieve elementen met een strakke, minimalistische stijl. Het bleek bijzonder populair in landen met een sterke hiphop- en straatcultuur, zoals de Verenigde Staten en delen van Europa. Wat het font bijzonder maakt, is de balans tussen elegantie en stoerheid — het voelt vintage aan, maar heeft een eigentijdse twist die perfect past bij de huidige design trends.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 2: Design & Interactie ====== -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Design &amp; Interactie</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">Vanuit mijn onderzoek maakte ik de vertaalslag naar een eigen ontwerp. Ik analyseerde het StyleTurn-font tot in detail:<br><br>
+                                        <strong>De Letters:</strong> Wat direct opvalt, is het subtiele gebruik van schuine lijnen en serifs. Veel letters beginnen met schuin aflopende serifs, wat een dynamisch effect geeft. De "T" vormt hierop een uitzondering; die blijft juist recht en robuust — een bewuste keuze van de ontwerper om variatie aan te brengen. De rechte lijnen eindigen vaak met een klein staartje, terwijl de bovenkant van letters altijd schuin afloopt. Bij ronde letters ontbreekt het staartje rechtsonder vaak, wat een strakker en moderner effect creëert.<br><br>
+                                        <strong>De Cijfers:</strong> De cijfers in StyleTurn zijn opvallend eenvoudig en strak. Ze zijn vrijwel zonder overdreven versieringen, wat zorgt voor een consistente, stoere uitstraling die perfect aansluit bij de rest van het font.<br><br>
+                                        <strong>Mijn favoriete letter: de G.</strong> Deze letter vat bijna alle stijlelementen van StyleTurn samen: strakke randen, subtiele staartjes, een vloeiende binnenlijn en een perfecte balans tussen elegantie en kracht. De afgeronde onderkant en schuine bovenkant geven de letter zijn dynamiek. Vanuit de "G" kun je vrijwel de hele stijl van het alfabet afleiden.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 2.png" alt="Design & Interactie" /></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 3: Finalizing ====== -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Finalizing</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 3.png" alt="Finalizing" /></div>
+                                        <p class="block-text">In de finaliseringsfase heb ik alle elementen samengebracht tot één samenhangend geheel. De schetsen en digitale experimenten zijn omgezet in een gepolijst artwork waarin het font optimaal tot zijn recht komt. Ik heb geëxperimenteerd met verschillende diktes (light en dark versies) en composities om te zien hoe StyleTurn zich gedraagt in diverse contexten.</p>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 6.png" alt="Volledig artwork" />
+                                        <div class="b-showcase-caption">Het uiteindelijke artwork met StyleTurn centraal</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 4: Style Guide ====== -->
+                            <div class="chapter-panel" data-index="3">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">04 — Style Guide</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 4.png" alt="Style Guide" /></div>
+                                        <p class="block-text">StyleTurn is een modern blackletter-font dat de essentie van hiphopcultuur vastlegt. Het combineert traditionele, decoratieve elementen met een strakke, minimalistische stijl. Het font is veelzijdig en geschikt voor uiteenlopende toepassingen zoals posters, kleding en logo's binnen de urban scene.<br><br>
+                                        <strong>ABCDEFGHIJKLMNOPQRSTUVWXYZ</strong><br>
+                                        <span style="font-size: 1.5rem; display: block; margin: 0.5rem 0;">abcdefghijklmnopqrstuvwxyz</span><br>
+                                        <strong>Kenmerken:</strong> Dynamisch door schuine lijnen en serifs, vintage look met eigentijdse twist, perfecte balans tussen elegantie en stoerheid.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 6.png" alt="Artwork" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 3.png" alt="Detail" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 2.png" alt="Letter G" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CLOSING (met verbeterde stats) ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="/imgs/Detail-pages/typografie/Portfolio-typografie-afb - 3.png" alt="Eindresultaat Typografie" />
+                    <div class="closing-showcase-text">StyleTurn — modern blackletter voor hiphop</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Het resultaat is een doordacht typografisch onderzoek en een krachtig artwork waarin StyleTurn centraal staat. Het font blijkt een perfecte match voor hiphop en breakdance: het heeft de rauwe energie van de straat, maar blijft elegant en veelzijdig genoeg voor uiteenlopende toepassingen.<br><br>
+                        Reflectie: Ik vond het vak typografie ontzettend interessant, maar het begon echt voor me te leven toen ik van schetsen overstapte naar digitaal ontwerpen. Hier kon ik echt spelen met het font en verschillende stijlen uitproberen. Hoewel ik in het begin een totaal andere visie had, ben ik blij met de richting waarin het uiteindelijk is gegaan. Voor mijn gevoel heb ik een modern, tijdloos lettertype gevonden dat precies past bij wat ik zocht. Als volgende stap zou ik het font willen testen in een echte campagne, bijvoorbeeld op posters voor een breakdance-evenement, om te zien hoe het zich in de praktijk houdt.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Bekijk het artwork →</a>
+                    </div>
+                    <!-- Verbeterde closing stats -->
+                    <div class="closing-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Artwork</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Weken</span>
+                            <span class="stat-value">3</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Font</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; Typografie — Quincy Sung</span>
+                    <span>Client — Personal Project</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <!-- Wordt dynamisch gevuld via JS (zelfde als andere detailpagina) -->
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/detailpage.js"></script>
+</body>
+</html>

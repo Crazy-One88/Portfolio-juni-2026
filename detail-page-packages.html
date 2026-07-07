@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Packet Parcel — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/detailpage-styles.css" />
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // Packet Parcel</a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="/imgs/Portfolio-banner-6.png" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">📦</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">Packet Parcel</h1>
+            <p class="wb-subtitle">Een interactieve reis door de wereld van je pakket — van afzender tot aan je voordeur.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">UI/UX Design</span>
+                <span class="wb-tag">Game Design</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">Packet Parcel</h2>
+                        <p class="info-desc">Voor mijn Meesterproef heb ik alle UI/UX-designprincipes die ik tijdens de minor heb geleerd samengebracht in één werkend prototype. Het resultaat is Packet Parcel: een interactieve, isometrische point-and-click game waarin je de reis van je pakket volgt — van afzender tot aan je voordeur. Maar dit is geen gewone track-and-trace-app. Tijdens de reis ontdek je hoe slecht sommige werkomstandigheden en leefomstandigheden in de logistieke keten zijn, hoeveel geld en moeite een pakket kost, en wat de impact is op de natuur. Het doel is om mensen bewust te maken van de verborgen kosten van hun online bestellingen, op een visueel aantrekkelijke en interactieve manier. Het prototype telt ongeveer 20 stappen en is volledig opgebouwd in een isometrische stijl.</p>
+                    </div>
+                    <!-- Nieuwe stats – label links, waarde rechts -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-label">Client</span>
+                            <span class="stat-value">Personal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Jaar</span>
+                            <span class="stat-value">2026</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Duur</span>
+                            <span class="stat-value">6 weken</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Figma</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- ====== HOOFDSTUK 1: Onderzoek ====== -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Onderzoek</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 3.png" alt="Onderzoek" /></div>
+                                        <p class="block-text">Ik startte met een uitgebreid onderzoek naar de verborgen wereld van logistiek en pakketbezorging. Wat gebeurt er echt nadat je op "bestellen" klikt?<br><br>
+                                        <strong>De Reis van een Pakket:</strong> Van magazijn, via sorteercentra, vrachtschepen, vliegtuigen, vrachtwagens tot aan de bezorger bij je deur.<br>
+                                        <strong>Ecologische Impact:</strong> De CO₂-uitstoot van transport, de hoeveelheid verpakkingsmateriaal en de inefficiëntie van retouren.<br>
+                                        <strong>Sociale Impact:</strong> Slechte werkomstandigheden in magazijnen, drukbezorgers die onder tijdsdruk staan, en lage lonen in de logistieke sector.<br>
+                                        <strong>Financiële Kosten:</strong> Wat kost een pakket echt? Niet alleen de verzendkosten, maar de verborgen kosten voor milieu en samenleving.</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 1.png" alt="Onderzoek 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 2.png" alt="Onderzoek 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 2: Design & Interactie ====== -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Design &amp; Interactie</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">De game is opgebouwd in een isometrische stijl, vergelijkbaar met de eerdere Survival 101-game, maar nu veel gedetailleerder en rijker aan visuele elementen. De wereld is top-down en 3D-achtig, waardoor de speler een overzichtelijk beeld heeft van de hele logistieke keten.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 4.png" alt="Design & Interactie" /></div>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 5.png" alt="Design 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 6.png" alt="Design 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 8.png" alt="Overzicht van de game" />
+                                        <div class="b-showcase-caption">Overzicht van de volledige isometrische wereld</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 3: Finalizing ====== -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Finalizing</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">In de finaliseringsfase heb ik alle elementen samengebracht tot één samenhangend, werkend prototype. De belangrijkste stappen waren:<br><br>
+                                        <strong>Content &amp; Storytelling:</strong> Het schrijven en verfijnen van alle teksten — de verhaallijn, de feiten, de keuzes en de feedback. Elke stap moest informatief en emotioneel raken.<br>
+                                        <strong>Visual Polish:</strong> Het aanscherpen van alle isometrische illustraties, iconen en achtergronden. Consistentie in stijl en kleur was cruciaal.<br>
+                                        <strong>Interactie &amp; Flow:</strong> Het testen en finetunen van de point-and-click interacties, zodat alles soepel aanvoelt en de gebruiker nooit vastloopt.<br>
+                                        <strong>Performance:</strong> Zorgen dat het prototype snel laadt en soepel werkt, ondanks de vele schermen en animaties.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 8.png" alt="Finalizing" /></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- einde chapters -->
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 9.png" alt="Resultaat 1" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 8.png" alt="Resultaat 2" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 4.png" alt="Resultaat 3" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CLOSING (met verbeterde stats) ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="/imgs/Detail-pages/meesterproef/Portfolio-packages-afb - 9.png" alt="Eindresultaat Packet Parcel" />
+                    <div class="closing-showcase-text">Packet Parcel — een interactieve track-and-trace-game</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Het resultaat is Packet Parcel: een interactieve, isometrische track-and-trace-game die de reis van een pakket visualiseert en tegelijkertijd bewustwording creëert over de verborgen kosten van logistiek. Het prototype bevat ongeveer 20 stappen, meerdere keuzemomenten, een rijke visuele stijl en een krachtige eindboodschap. Spelers worden uitgenodigd om na te denken over hun eigen koopgedrag en de impact daarvan op de natuur en de samenleving.<br><br>
+                        Reflectie: Dit project was de ultieme test van alles wat ik tijdens de minor heb geleerd. Van typografie en grid-systemen tot UX-onderzoek, interactie-ontwerp en visuele storytelling — alles kwam samen in één prototype. De grootste uitdaging was het vinden van de balans tussen educatie en spelplezier: te veel informatie en de speler haakt af, te weinig en de boodschap gaat verloren. Ik ben trots op de manier waarop ik de verborgen wereld van logistiek heb weten te visualiseren en de speler een persoonlijke, emotionele ervaring heb kunnen bieden.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Bekijk live prototype →</a>
+                    </div>
+                    <!-- Verbeterde closing stats -->
+                    <div class="closing-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Stappen</span>
+                            <span class="stat-value">20</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Weken</span>
+                            <span class="stat-value">6</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Prototype</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; UX — Quincy Sung</span>
+                    <span>Client — Meesterproef</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <!-- Wordt dynamisch gevuld via JS (zelfde als andere detailpagina) -->
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/detailpage.js"></script>
+</body>
+</html>

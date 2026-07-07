@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survival 101 — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/detailpage-styles.css" />
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // Survival 101</a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="/imgs/Portfolio-banner-5.png" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">🧟</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">SURVIVAL 101</h1>
+            <p class="wb-subtitle">Interactieve overlevingsgame — leer overleven in een zombie-apocalypse.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">Game Design</span>
+                <span class="wb-tag">Prototype</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">Survival 101</h2>
+                        <p class="info-desc">Voor dit project ontwikkelde ik Survival 101, een interactieve point-and-click game met een isometrische top-down stijl. Het doel was om gebruikers op een speelse en leerzame manier kennis te laten maken met overlevingstechnieken tijdens een zombie-apocalypse. Door middel van mini-games, tests en keuzemomenten leren spelers wat ze wel en niet moeten eten, hoe ze gevaarlijke situaties herkennen en welke strategieën het beste werken in een post-apocalyptische wereld. De game combineert educatie met entertainment, en de isometrische stijl geeft het een unieke, strategische uitstraling. <br><br><strong>Design challenge:</strong> Hoe kan ik een interactieve game ontwerpen die spelers op een leuke en toegankelijke manier leert overleven in een zombie apocalypse?</p>
+                    </div>
+                    <!-- Nieuwe stats – label links, waarde rechts -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-label">Client</span>
+                            <span class="stat-value">Personal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Jaar</span>
+                            <span class="stat-value">2026</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Duur</span>
+                            <span class="stat-value">4 weken</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Figma</span>
+                    <span class="tool-chip">Unity</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- ====== HOOFDSTUK 1: Onderzoek ====== -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Onderzoek</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 1.png" alt="Onderzoek" /></div>
+                                        <p class="block-text">Ik startte met een onderzoek naar bestaande overlevingsgames en educatieve interactieve ervaringen. Ik analyseerde games zoals Don't Starve, Project Zomboid en The Walking Dead om te begrijpen hoe zij overlevingselementen en keuzemomenten verwerken in hun gameplay. Daarnaast onderzocht ik de isometrische stijl — een visuele techniek die een 3D-effect creëert in een 2D-omgeving, perfect voor strategische spellen omdat het een overzichtelijk speelveld biedt.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 2: Educatief ====== -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Educatief</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">Het educatieve aspect richtte zich op:<br><br>
+                                        <strong>Voedselveiligheid:</strong> Wat kun je nog eten na een uitbraak? Hoe herken je bedorven of besmet voedsel?<br>
+                                        <strong>Overlevingstechnieken:</strong> Hoe zuiver je water? Hoe maak je een schuilplaats?<br>
+                                        <strong>Besluitvorming:</strong> Welke keuzes maak je in een crisis? Wat is de prioriteit?<br><br>
+                                        Uit mijn onderzoek bleek dat de meeste overlevingsspellen vooral actiegericht zijn, terwijl er weinig spellen zijn die daadwerkelijk kennis overbrengen op een gestructureerde, educatieve manier. Dit was precies de niche die ik wilde vullen met Survival 101.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 2.png" alt="Educatief" /></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 3: Interactie ====== -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Interactie</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 3.png" alt="Interactie" /></div>
+                                        <p class="block-text">Het ontwerp van Survival 101 draait om een isometrische top-down wereld waarin de speler een personage bestuurt via point-and-click. De wereld is opgedeeld in verschillende zones: een verlaten supermarkt, een vervuilde waterbron, een veilige schuilplaats en een gevaarlijk stadsgebied. Elke zone bevat interactieve objecten en uitdagingen.</p>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 5.png" alt="Overzicht van de gamewereld" />
+                                        <div class="b-showcase-caption">Isometrische top-down wereld met meerdere zones</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ====== HOOFDSTUK 4: Finalizing ====== -->
+                            <div class="chapter-panel" data-index="3">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">04 — Finalizing</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 4.png" alt="Finalizing" /></div>
+                                        <p class="block-text">In de finaliseringsfase heb ik alle losse elementen samengevoegd tot één speelbare ervaring. De belangrijkste stappen waren:<br><br>
+                                        <strong>Gameplay Loop:</strong> Het testen en finetunen van de gameplay-loop — bewegen, ontdekken, testen, leren, herhalen.<br>
+                                        <strong>Balans:</strong> Zorgen dat de uitdaging niet te moeilijk (frustrerend) of te makkelijk (saai) was. De educatieve feedback moest belonend aanvoelen.<br>
+                                        <strong>Visual Polish:</strong> Het aanscherpen van de isometrische visuals, schaduwen en belichting om de wereld geloofwaardig en sfeervol te maken.<br>
+                                        <strong>Testing:</strong> Het laten testen van de game door medestudenten om te zien of de instructies duidelijk waren en de leerdoelen werden behaald.<br>
+                                        <strong>Storytelling:</strong> Het toevoegen van een dunne verhaallijn die de speler motiveert om verder te spelen — bijvoorbeeld het vinden van een veilige haven.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 5.png" alt="Overzicht" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 6.png" alt="Resultaat" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 2.png" alt="Educatief" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CLOSING (met verbeterde stats) ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="/imgs/Detail-pages/survival101/Portfolio-survival101-afb - 6.png" alt="Eindresultaat Survival 101" />
+                    <div class="closing-showcase-text">Survival 101 — leer overleven op een speelse manier</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Reflectie: Dit project heeft me geleerd hoe je educatie en entertainment kunt combineren zonder dat het een belerend of saai gevoel geeft. De uitdaging lag in het vinden van de juiste balans tussen gameplay en leerstof — te veel tekst en de speler haakt af, te weinig en de leerdoelen worden niet behaald. Ik ben trots op de isometrische stijl en de manier waarop de wereld tot leven komt. Als volgende stap zou ik de game verder willen uitbreiden met meer levels, complexere scenario's en een scoresysteem dat spelers uitdaagt om hun kennis te verbeteren. Ook zou ik een multiplayer-optie willen onderzoeken, zodat spelers samen kunnen overleven.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Speel de demo →</a>
+                    </div>
+                    <!-- Verbeterde closing stats -->
+                    <div class="closing-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Prototype</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Weken</span>
+                            <span class="stat-value">4</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Zones</span>
+                            <span class="stat-value">4</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; Game — Quincy Sung</span>
+                    <span>Client — Personal Project</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <!-- Wordt dynamisch gevuld via JS (zelfde als andere detailpagina) -->
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/detailpage.js"></script>
+</body>
+</html>

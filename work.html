@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Werk</title>
+    <link rel="stylesheet" href="/css/work.css">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-wrapper">
+        <div class="logo">QS // SUNG // WORK</div>
+        <button class="hamburger" id="hamburger-btn">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-menu">
+            <a href="/Index.html/index.html">Home</a>
+            <a href="/Index.html/work.html">Work</a>
+            <a href="/Index.html/about.html">About</a>
+            <a href="/Index.html/contact.html">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ============ BANNER (full‑width, 90vh) ============ -->
+<section class="work-banner" id="workBanner">
+    <div class="wb-bg" id="wbBg"></div>
+    <div class="wb-progress"><div class="wb-progress-bar" id="wbProgressBar"></div></div>
+
+    <div class="wb-content" id="wbContent">
+        <div class="wb-text-group">
+            <span class="wb-label" id="wbLabel">Featured //</span>
+            <h1 class="wb-title" id="wbTitle">RC-Cycles <br> Digitale ervaringen Me</h1>
+            <div class="wb-meta" id="wbMeta"></div>
+        </div>
+        <a href="#" class="wb-cta-btn" id="wbCtaBtn">Project details →</a>
+    </div>
+
+    <!-- Aanbevolen thumbnails (in de banner) -->
+    <div class="wb-recommended" id="wbRecommended">
+        <h3 class="wb-rec-title">Aanbevolen projecten</h3>
+        <div class="wb-rec-row" id="wbRecRow"></div>
+    </div>
+
+    <button class="wb-arrow prev" id="wbPrev" aria-label="Vorige">&#8592;</button>
+    <button class="wb-arrow next" id="wbNext" aria-label="Volgende">&#8594;</button>
+    <div class="wb-indicators" id="wbIndicators"></div>
+    <button class="wb-expand-btn" id="wbExpandBtn" title="Bekijk alle banners">III</button>
+
+    <div class="wb-expand-panel">
+        <div class="wb-expand-row" id="wbExpandRow"></div>
+    </div>
+
+    <div class="wb-fade-bottom"></div>
+</section>
+
+<!-- ============ TOGGLE KNOP VOOR GALERIJ ============ -->
+<div class="gallery-toggle-wrapper">
+    <button class="gallery-toggle-btn" id="galleryToggleBtn">Bekijk alle projecten ▼</button>
+</div>
+
+<!-- ============ GALERIJ (uitklapbaar, alleen grid) ============ -->
+<div class="work-gallery-wrapper" id="workGalleryWrapper">
+    <section class="work-gallery-section">
+        <div class="work-gallery" id="workGallery"></div>
+    </section>
+</div>
+
+<script src="/js/work.js"></script>
+<script src="/js/script.js"></script>
+
+</body>
+</html>

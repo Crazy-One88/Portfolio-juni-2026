@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Animatie — Projectdetail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/detailpage-styles.css" />
+</head>
+<body>
+
+    <!-- ============ BACK BUTTON ============ -->
+    <button class="back-btn" onclick="history.back()">← Terug</button>
+
+    <!-- ============ NAV ============ -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">QS // GALLERY // 3D Animatie</a>
+            <div class="nav-links" id="nav-menu">
+                <a href="/Index.html/index.html">Home</a>
+                <a href="/Index.html/work.html">Work</a>
+                <a href="/Index.html/about.html">About</a>
+                <a href="/Index.html/contact.html">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER (80vh, fixed) ============ -->
+    <div class="work-banner" id="workBanner">
+        <div class="wb-bg">
+            <img class="wb-bg-img" id="bannerImage" src="/imgs/Portfolio-banner-4.png" alt="Project hero" />
+        </div>
+        <div class="wb-slide">
+            <div class="wb-cn-tag">車</div>
+            <div class="wb-label">Project //</div>
+            <h1 class="wb-title">3D Animatie</h1>
+            <p class="wb-subtitle">Sportwagen in een levende omgeving — van schets tot finale animatie.</p>
+            <div class="wb-meta">
+                <span class="wb-tag">2026</span>
+                <span class="wb-tag">3D Animation</span>
+                <span class="wb-tag">Blender</span>
+                <a href="#chapters" class="wb-cta">Bekijk het proces →</a>
+            </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+        </div>
+        <button class="scroll-down" id="scrollDownBtn" aria-label="Scroll naar content">↓</button>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main-content">
+        <div class="page-wrapper">
+
+            <!-- ===== INFO SECTION ===== -->
+            <section class="info-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">信息</span>
+                    <span class="meta-number">01 // Overzicht</span>
+                </div>
+                <div class="info-grid">
+                    <div>
+                        <h2 class="info-title">3D Animatie</h2>
+                        <p class="info-desc">Voor het vak 3D Animatie moest ik een object ontwerpen en animeren in een programma naar keuze. Ik koos voor 3D omdat ik wilde zien hoe ver ik kon gaan. Niet alleen met het modelleren van een auto, maar ook met het creëren van een complete, levendige omgeving (geïnspireerd op de Toyota GT86) in een gedetailleerde garage, compleet met draaiende wielen, bewegende achtergrond en sfeervolle belichting. Het project groeide uit tot een miniatuurwereld waarin alles in beweging is.</p>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-label">Client</span>
+                            <span class="stat-value">Personal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Jaar</span>
+                            <span class="stat-value">2026</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Duur</span>
+                            <span class="stat-value">4 weken</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-line">
+                    <span class="tools-line-label">Tools</span>
+                    <span class="tool-chip">Blender</span>
+                </div>
+            </section>
+
+            <!-- ===== CHAPTERS ===== -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">章節</span>
+                    <span class="meta-number">02 // Processtappen</span>
+                </div>
+                <div class="ch-tabs-bar">
+                    <button class="ch-tab-scroll" id="tabScrollLeft">◀</button>
+                    <div class="ch-tabs-inner" id="tabsInner"></div>
+                    <button class="ch-tab-scroll" id="tabScrollRight">▶</button>
+                </div>
+                <div class="ch-progress-track"><div class="ch-progress-bar" id="progressBar"></div></div>
+
+                <div class="ch-shell">
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="prevBtn">◀</button></div>
+                    <div class="chapters-viewport" id="chaptersViewport">
+                        <div class="chapters-track" id="chaptersTrack">
+                            <!-- === HOOFDSTUK 1 === -->
+                            <div class="chapter-panel" data-index="0">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">01 — Sketches</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 1.png" alt="Sketches" /></div>
+                                        <p class="block-text">Ik begon met het verkennen van mogelijkheden: wat zou ik kunnen animeren? Ik maakte ruwe schetsen van verschillende objecten en voertuigen om een beeld te krijgen van wat haalbaar en interessant was. Al snel viel mijn keuze op een auto — een voertuig met veel karakter, duidelijke vormen en wielen die zich perfect lenen voor animatie. De eerste schetsen waren nog los en experimenteel: ik tekende zijaanzichten, vooraanzichten en verschillende autotypes om te bepalen welke stijl ik wilde nastreven. De keuze viel uiteindelijk op een sportieve, strakke auto met een dynamische houding.</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 2.png" alt="Schets 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 3.png" alt="Schets 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- === HOOFDSTUK 2 === -->
+                            <div class="chapter-panel" data-index="1">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">02 — Base Model</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">Het eerste 3D-model was een black-out, lage poly auto, bewust eenvoudig en blokkerig. Deze fase diende als basis om de verhoudingen en de algemene vorm te bepalen. Het was niet mooi, maar het gaf me wel een raamwerk om mee te werken. De low-poly versie hielp me om snel te itereren zonder vast te lopen in details. Het was een ruwe, bijna abstracte interpretatie van een auto, maar het had de juiste verhoudingen en een duidelijke silhouet.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 4.png" alt="Base Model" /></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- === HOOFDSTUK 3 === -->
+                            <div class="chapter-panel" data-index="2">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">03 — Upgrade</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 5.png" alt="Upgrade" /></div>
+                                        <p class="block-text">Na de basis was het tijd voor de upgrade. Ik begon opnieuw, maar nu met meer ervaring en een duidelijker doel voor ogen. Het resultaat is een gedetailleerde, gestroomlijnde sportwagen, geïnspireerd op de Toyota GT86. Het model heeft vloeiende lijnen, een sportieve uitstraling en een opvallende rode kleur die de auto een agressieve, dynamische look geeft. Ik werkte nauwkeurig aan elke curve, elke reflector en elk detail — van de koplampen tot de velgen. Het voelde alsof ik de auto echt tot leven bracht, steen voor steen. Het model was nu niet meer herkenbaar als dat blokkerige begin; het was een volwaardige sportwagen geworden.</p>
+                                    </div>
+                                    <div class="b-grid-3">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 6.png" alt="Upgrade detail 1" /></div>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 7.png" alt="Upgrade detail 2" /></div>
+                                        <div class="block-img"><!-- extra placeholder --></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- === HOOFDSTUK 4 === -->
+                            <div class="chapter-panel" data-index="3">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">04 — Animation</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">Nu het model klaar was, richtte ik me op de animatie. Het belangrijkste element was natuurlijk de wielen — die moesten draaien alsof de auto reed. Maar ik wilde verder gaan. Ik besloot niet alleen de wielen te animeren, maar ook de omgeving eromheen. Door de achtergrond te laten bewegen, ontstond het effect dat de auto daadwerkelijk door een landschap reed. Het was een simpele maar effectieve truc: de auto stond stil, maar de wereld eromheen bewogen.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 8.png" alt="Animation" /></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- === HOOFDSTUK 5 === -->
+                            <div class="chapter-panel" data-index="4">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">05 — Environment</h3>
+                                    <div class="b-image-text">
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 9.png" alt="Environment" /></div>
+                                        <p class="block-text">Wat begon als een eenvoudige auto, groeide uit tot een complete environment. Ik creëerde een buitenomgeving met een bos, gebouwen en een weg die voorbijschoot, alsof de auto in volle snelheid reed. Het contrast tussen de rode auto en het groene, natuurlijke landschap gaf een prachtig visueel effect. Maar ik wilde ook een binnenomgeving: een garage waarin de auto geparkeerd stond. De garage kreeg details zoals gereedschap aan de muur, een betonnen vloer, een werkbank en sfeervolle belichting. De combinatie van binnen- en buitenomgeving gaf me de mogelijkheid om twee totaal verschillende sferen te verkennen.</p>
+                                    </div>
+                                    <div class="b-showcase">
+                                        <img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 11.png" alt="Volledige omgeving" />
+                                        <div class="b-showcase-caption">Volledige omgeving — binnen en buiten</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- === HOOFDSTUK 6 === -->
+                            <div class="chapter-panel" data-index="5">
+                                <div class="chapter-panel-inner">
+                                    <h3 class="chapter-heading">06 — Finalizing</h3>
+                                    <div class="b-text-image">
+                                        <p class="block-text">In de finaliseringsfase heb ik alle elementen samengebracht tot één vloeiende animatie. De belangrijkste stappen waren:<br><br>
+                                        <strong>Belichting:</strong> Het finetunen van de verlichting in zowel de garage als de buitenomgeving om de juiste sfeer te creëren.<br>
+                                        <strong>Textures &amp; Materialen:</strong> Het toevoegen van realistische materialen (metaal, glas, rubber, beton) om de modellen geloofwaardig te maken.<br>
+                                        <strong>Renderinstellingen:</strong> Het optimaliseren van de renderinstellingen voor een zo hoog mogelijke beeldkwaliteit zonder dat de bestanden te groot werden.<br>
+                                        <strong>Montage:</strong> Het samenstellen van de verschillende animaties tot één vloeiende video met de mooiste camerabewegingen, 'rijdende' shots en 'flight' animaties die de garage tot leven brengen.<br><br>
+                                        Het eindresultaat is een dynamische, cinematografische video waarin de auto en zijn omgeving op een natuurlijke, levendige manier samenspelen.</p>
+                                        <div class="block-img"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 12.png" alt="Finalizing" /></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- /chapters-track -->
+
+                        <div class="ch-next-wrap">
+                            <button class="nova-btn ch-next-btn" id="nextChapterBtn">Volgende hoofdstuk →</button>
+                        </div>
+                    </div> <!-- /chapters-viewport -->
+
+                    <div class="ch-arrow-col"><button class="nav-arrow" id="nextBtn">▶</button></div>
+                </div> <!-- /ch-shell -->
+            </section>
+
+            <!-- ===== SHOWCASE ===== -->
+            <section class="showcase-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">展示</span>
+                    <span class="meta-number">03 // Eindresultaat</span>
+                </div>
+                <h2 class="info-title" style="margin-bottom: 2rem;">In beeld gebracht</h2>
+                <div class="showcase-container">
+                    <div class="showcase-slides" id="showcaseSlides">
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 11.png" alt="Omgeving" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 13.png" alt="Resultaat" /></div>
+                        <div class="showcase-slide"><img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 9.png" alt="Buitenomgeving" /></div>
+                    </div>
+                    <button class="showcase-arrow prev" id="showcasePrev">◀</button>
+                    <button class="showcase-arrow next" id="showcaseNext">▶</button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="showcase-dot active" data-index="0"></button>
+                        <button class="showcase-dot" data-index="1"></button>
+                        <button class="showcase-dot" data-index="2"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CLOSING (met verbeterde stats) ===== -->
+            <section class="closing-section">
+                <div class="section-meta header-tag-cn">
+                    <span class="asian-character">結語</span>
+                    <span class="meta-number">05 // Afsluiting</span>
+                </div>
+                <div class="closing-showcase">
+                    <img src="/imgs/Detail-pages/car-model/Portfolio-car-model-afb - 13.png" alt="Eindresultaat" />
+                    <div class="closing-showcase-text">Het eindresultaat: een complete 3D‑animatie van een rode sportwagen</div>
+                </div>
+                <div class="closing-grid">
+                    <div>
+                        <p class="closing-text">Het resultaat is een complete 3D-animatie van een rode sportwagen in zowel een garage als een buitenomgeving. De auto is volledig zelf gemodelleerd, de omgevingen zijn zelf ontworpen, en de animaties van draaiende wielen tot bewegende achtergronden zorgen voor een overtuigend, levendig geheel. Ik ben het meest trots op de transformatie van een simpel, lelijk low-poly model naar een gedetailleerde, realistische sportwagen, en de manier waarop ik de omgevingen heb weten te vullen met sfeer en details.<br><br>
+                        Reflectie: Dit project heeft me laten zien hoe ver je kunt komen door te blijven itereren. Het begon met een ruwe schets en een blokkerig 3D-model, maar door door te zetten en telkens een stap verder te gaan, groeide het uit tot iets waar ik echt trots op ben. De keuze om niet alleen de auto, maar ook de omgeving te modelleren en te animeren, maakte het project uitdagender maar ook veel bevredigender. Als volgende stap zou ik willen experimenteren met character animation of physics simulation — een auto die echt over een weg rijdt met stuiterende vering, in plaats van een statisch model met een bewegende achtergrond. Ook zou ik de garage verder willen uitbreiden met meer interactieve elementen.</p>
+                        <a href="#" class="nova-btn orange-fill closing-cta">Bekijk live project →</a>
+                    </div>
+                    <!-- Verbeterde closing stats -->
+                    <div class="closing-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Weken</span>
+                            <span class="stat-value">4</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Designer</span>
+                            <span class="stat-value">1</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Omgevingen</span>
+                            <span class="stat-value">2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-credits">
+                    <span>Design &amp; 3D — Quincy Sung</span>
+                    <span>Client — Personal Project</span>
+                    <span>2026</span>
+                </div>
+            </section>
+
+            <!-- ===== AANBEVOLEN CAROUSEL ===== -->
+            <section class="recommended-section">
+                <div class="rec-header">
+                    <div>
+                        <div class="section-meta header-tag-cn">
+                            <span class="asian-character">推薦</span>
+                            <span class="meta-number">04 // Meer werk</span>
+                        </div>
+                        <h2 class="rec-title">Aanbevolen projecten</h2>
+                    </div>
+                    <div class="rec-controls">
+                        <button class="rec-arrow" id="recPrev">◀</button>
+                        <button class="rec-arrow" id="recNext">▶</button>
+                    </div>
+                </div>
+                <div class="rec-track" id="recTrack">
+                    <!-- Wordt dynamisch gevuld via JS -->
+                </div>
+            </section>
+
+        </div> <!-- /page-wrapper -->
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="page-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>QS // SUNG</h2>
+                    <p>Brute functionaliteit fused met compromisloze esthetiek.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <ul class="footer-socials">
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <span>&copy; 2026 Quincy Sung. Alle rechten voorbehouden.</span>
+                <span>Ontworpen met precisie.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">✕</button>
+        <div class="lb-stage">
+            <button class="lb-arrow prev" id="lbPrev">◀</button>
+            <img id="lbImage" src="" alt="" />
+            <button class="lb-arrow next" id="lbNext">▶</button>
+        </div>
+        <div class="lb-caption" id="lbCaption"></div>
+        <div class="lb-dots" id="lbDots"></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/detailpage.js"></script>
+</body>
+</html>
