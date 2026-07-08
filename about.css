@@ -1,0 +1,139 @@
+/* ==========================================================================
+   ABOUT.CSS - PAGINA SPECIFIEKE STYLEN (ABOUT ME)
+   ========================================================================== */
+
+.section-spacer { padding: 16rem 0 0 0; position: relative; }
+
+/* --- UNIFORME TITEL STIJL (nog 25% kleiner) --- */
+.section-title {
+    font-size: 4vw;              /* was 5.25vw → 25% kleiner */
+    line-height: 0.9;
+    margin-bottom: 1.5rem;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+}
+
+.section-header { margin-bottom: 3rem; }
+.title-group { margin-bottom: 1.5rem; }
+
+/* --- 1. INTRO --- */
+.about-intro .asian-character { right: -4vw; top: 0; }
+.intro-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 6rem; align-items: center; }
+.intro-avatar { width: 100%; aspect-ratio: 1; border-radius: var(--radius-statement); object-fit: cover; transition: transform 0.5s ease; }
+.intro-avatar:hover { transform: scale(1.02); }
+.intro-content p { margin-top: 2rem; max-width: 55ch; }
+
+.intro-stats { display: flex; gap: 3rem; margin-top: 3rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2.5rem; }
+.intro-stat { display: flex; flex-direction: column; }
+.stat-num { font-size: 3rem; font-weight: 900; color: var(--signal-gold); line-height: 1; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.stat-label { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.5rem; color: var(--gray-light); }
+
+/* --- 2. DETAILS / STATS --- */
+.details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
+.details-text p { margin-top: 1.5rem; }
+.details-text p + p { margin-top: 1rem; }
+
+.stats-list { list-style: none; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 2.5rem; }
+.stats-list li { display: flex; justify-content: space-between; align-items: center; padding: 1.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+.stats-key { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-light); }
+.stats-val { font-size: 1.1rem; font-weight: 700; color: var(--white-premium); text-align: right; }
+
+/* --- 3. SKILLS --- */
+.about-skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--grid-gap); }
+.skill-block {
+    background: var(--gray-dark); padding: 3rem; border-radius: var(--radius-statement);
+    transition: border-color 0.3s, transform 0.3s ease; border: 2px solid transparent;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+}
+.skill-block:hover { border-color: var(--signal-gold); transform: translateY(-4px); }
+
+.skill-icon-img {
+    width: 90%;
+    height: 90%;
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    margin-bottom: 2rem;
+    transition: transform 0.4s ease;
+}
+.skill-block:hover .skill-icon-img { transform: scale(1.05); }
+
+/* --- Uniforme titel in skill-block (nog 25% kleiner) --- */
+.skill-block h3 {
+    font-size: 1.1rem;           /* was 1.5rem → 25% kleiner */
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    margin-bottom: 1.2rem;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* --- 4. TOOLS --- */
+.tools-showcase {
+    border-radius: var(--radius-statement);
+    overflow: hidden;
+    background: transparent;
+    transition: transform 0.4s ease;
+}
+.tools-showcase:hover { transform: scale(1.01); }
+.tools-image { width: 100%; display: block; object-fit: cover; }
+
+/* --- 5. PROCESS --- */
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--grid-gap); }
+.process-step { position: relative; padding-top: 3rem; border-top: 2px solid var(--white-premium); }
+.process-step .step-num { font-size: 0.9rem; font-weight: 700; color: var(--signal-gold); position: absolute; top: 1rem; }
+
+/* --- Uniforme titel in process (nog 25% kleiner) --- */
+.process-step h3 {
+    font-size: 1.1rem;           /* was 1.5rem → 25% kleiner */
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    margin-bottom: 1.2rem;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* --- 6. JOURNEY --- */
+.journey-timeline { position: relative; padding-left: 3.5rem; border-left: 1px solid rgba(255,255,255,0.1); display: flex; flex-direction: column; gap: 4.5rem; margin-bottom: 4rem; }
+.journey-item { position: relative; }
+.journey-item::before { content: ''; position: absolute; left: -3.95rem; top: 0.4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--black-matte); border: 2px solid var(--signal-gold); }
+.journey-item:last-child::before { border-style: dashed; background: transparent; }
+.journey-period { font-family: monospace; color: var(--signal-gold); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* --- Uniforme titel in journey (nog 25% kleiner) --- */
+.journey-title {
+    font-size: 1.1rem;           /* was 1.5rem → 25% kleiner */
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    margin: 0.75rem 0 1em 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.journey-desc { max-width: 60ch; }
+
+/* --- METRICS / STUDIO STATS --- */
+.metrics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--grid-gap); border-top: 1px solid rgba(255,255,255,0.1); padding-top: 4rem; }
+.metric-item { display: flex; flex-direction: column; }
+.metric-num { font-size: 5rem; font-weight: 900; color: var(--signal-gold); line-height: 1; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.metric-label { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 1rem; color: var(--white-premium); }
+.metric-desc { font-size: 0.95rem; color: var(--gray-light); margin-top: 0.5rem; }
+
+/* --- RESPONSIVENESS ABOUT PAGE --- */
+@media (max-width: 1024px) {
+    .page-wrapper { width: 90%; }
+    .section-spacer { padding: 10rem 0 0 0; }
+    .intro-grid, .details-grid { grid-template-columns: 1fr; gap: 4rem; }
+    .about-skills-grid { grid-template-columns: 1fr 1fr; }
+    .process-grid { grid-template-columns: 1fr 1fr; }
+    .intro-stats { gap: 2rem; flex-wrap: wrap; }
+    .stats-list li { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+    .stats-val { text-align: left; }
+    .section-title { font-size: 5vw; }  /* tablet: iets groter */
+}
+
+@media (max-width: 600px) {
+    .section-title { font-size: 6vw; }   /* mobiel: leesbaar houden */
+    .header-tag-cn { font-size: 4.8vw; margin-bottom: 0.8rem; }
+    .about-skills-grid, .process-grid { grid-template-columns: 1fr; }
+    .journey-title { font-size: 1rem; }
+    .skill-block h3, .process-step h3 { font-size: 1rem; }
+}

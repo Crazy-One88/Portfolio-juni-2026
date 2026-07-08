@@ -1,0 +1,353 @@
+/* ==========================================================================
+   GALLERY PAGE CONTENTS (GALLERY.CSS)
+   ========================================================================== */
+
+.main-content {
+    padding-top: 8rem; /* Ruimte voor de fixed header */
+}
+
+/* ── 1. FEATURED BANNER SLIDER ── */
+.work-banner {
+    position: relative;
+    width: 100%;
+    min-height: 480px;
+    background: var(--gray-dark);
+    border-radius: var(--radius-statement);
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    margin-bottom: 4rem;
+}
+
+.wb-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.wb-bg-grid {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.wb-progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: var(--signal-orange);
+    width: 0%;
+    z-index: 3;
+    transition: width 0.1s linear; /* Zorgt voor een vloeiende progress-balk */
+}
+
+.wb-label {
+    position: relative;
+    z-index: 2;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    color: var(--signal-orange);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.wb-title {
+    position: relative;
+    z-index: 2;
+    font-size: 3.5rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+    max-width: 800px;
+}
+
+.wb-subtitle {
+    position: relative;
+    z-index: 2;
+    font-size: 1.1rem;
+    color: var(--gray-light);
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.wb-meta {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.wb-tag {
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.wb-cta {
+    margin-left: auto;
+    color: var(--white-premium);
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.wb-cta:hover {
+    color: var(--signal-orange);
+}
+
+.wb-indicators {
+    position: absolute;
+    right: 4rem;
+    top: 4rem;
+    display: flex;
+    gap: 0.5rem;
+    z-index: 2;
+}
+
+.wbi {
+    width: 40px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.wbi.active {
+    background: var(--signal-orange);
+}
+
+/* ── 2. FILTERS ── */
+.work-filters {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.wf-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--gray-light);
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.wf-btn:hover,
+.wf-btn.active {
+    background: var(--white-premium);
+    color: var(--black-matte);
+    border-color: var(--white-premium);
+}
+
+/* ── 3. GALLERY GRID ── */
+.work-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+    margin-bottom: 6rem;
+}
+
+.work-item {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: var(--gray-dark);
+    border-radius: var(--radius-statement);
+    overflow: hidden;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: border-color 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* JavaScript Filter State: verbergt kaarten op een cleane manier */
+.work-item.is-hidden {
+    opacity: 0.1;
+    pointer-events: none;
+    /* Als de grid moet inklappen gebruik display: none, 
+       als de layout rigide moet blijven (zoals je beschreef) gebruiken we opacity */
+}
+
+.work-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.work-item:hover {
+    border-color: var(--signal-orange);
+}
+
+.work-item:hover .work-thumbnail {
+    transform: scale(1.04);
+}
+
+.work-item-meta {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background: rgba(10, 10, 11, 0.6);
+    backdrop-filter: blur(8px);
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--white-premium);
+    z-index: 2;
+}
+
+.work-item-arrow {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 40px;
+    height: 40px;
+    background: var(--white-premium);
+    color: var(--black-matte);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: 700;
+    z-index: 2;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.work-item:hover .work-item-arrow {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.work-item-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 2.5rem 2rem;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    z-index: 2;
+}
+
+.work-item-tag {
+    font-size: 0.85rem;
+    color: var(--signal-orange);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.work-item-title {
+    font-size: 1.75rem;
+    font-weight: 900;
+    color: var(--white-premium);
+    letter-spacing: -0.01em;
+}
+
+/* ── 4. CASE STUDIES FEATURED STRIP ── */
+.work-featured-strip {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 5rem;
+    margin-bottom: 4rem;
+}
+
+.wfs-label {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: var(--signal-orange);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+
+.wfs-heading {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 3rem;
+}
+
+.wfs-row {
+    display: flex;
+    flex-direction: column;
+}
+
+.wfs-card {
+    display: grid;
+    grid-template-columns: 1fr 3fr 2fr;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    text-decoration: none;
+    color: var(--white-premium);
+    transition: padding-left 0.3s ease, color 0.3s ease;
+}
+
+.wfs-card:hover {
+    padding-left: 1rem;
+    color: var(--signal-orange);
+}
+
+.wfs-year {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.wfs-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.wfs-tag {
+    text-align: right;
+    color: var(--gray-light);
+    font-size: 0.95rem;
+}
+
+/* ── RESPONSIVITY ── */
+@media (max-width: 900px) {
+    .work-gallery {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .wb-title {
+        font-size: 2.5rem;
+    }
+
+    .wb-indicators {
+        display: none;
+    }
+
+    .wfs-card {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+        padding: 1.5rem 0;
+    }
+
+    .wfs-tag {
+        text-align: left;
+    }
+}
